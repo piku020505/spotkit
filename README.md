@@ -43,7 +43,7 @@ A good one makes someone think *"I understand what this feature does."* Never
 **Claude Code**
 
 ```bash
-git clone https://github.com/pravin/spotkit.git \
+git clone https://github.com/piku020505/spotkit.git \
   ~/.claude/skills/spotkit
 ```
 
@@ -54,7 +54,7 @@ for a product.
 **Codex**
 
 ```bash
-git clone https://github.com/pravin/spotkit.git \
+git clone https://github.com/piku020505/spotkit.git \
   ~/.agents/skills/spotkit
 ```
 
@@ -265,9 +265,9 @@ of them by hand.
 
 ## Author
 
-Spotkit was built by **[pravin](https://github.com/pravin)**.
+Spotkit was built by **[pravin](https://github.com/piku020505)**.
 
-[GitHub](https://github.com/pravin)
+[GitHub](https://github.com/piku020505)
 
 ## Credits
 

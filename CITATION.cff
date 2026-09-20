@@ -6,9 +6,9 @@ message: >-
 type: software
 authors:
   - given-names: pravin
-    website: https://github.com/pravin
-repository-code: https://github.com/pravin/spotkit
-url: https://github.com/pravin/spotkit
+    website: https://github.com/piku020505
+repository-code: https://github.com/piku020505/spotkit
+url: https://github.com/piku020505/spotkit
 abstract: >-
   Spotkit is a Claude Code skill that turns a feature description into a
   minimal, abstract product illustration, written as deterministic SVG rather

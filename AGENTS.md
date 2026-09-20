@@ -25,9 +25,9 @@ minimal SVG product illustration that matches a fixed visual system.
 
 Fetch the raw files, not the GitHub pages around them:
 
-- https://raw.githubusercontent.com/pravin/spotkit/main/SPEC.md
-- https://raw.githubusercontent.com/pravin/spotkit/main/references/icons.md
-- https://raw.githubusercontent.com/pravin/spotkit/main/references/examples.md (all twelve layouts, to adapt)
+- https://raw.githubusercontent.com/piku020505/spotkit/main/SPEC.md
+- https://raw.githubusercontent.com/piku020505/spotkit/main/references/icons.md
+- https://raw.githubusercontent.com/piku020505/spotkit/main/references/examples.md (all twelve layouts, to adapt)
 
 ## Changing the skill itself
 

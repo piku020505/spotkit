@@ -215,7 +215,7 @@ layout more than twice in twelve, and at most two full-width header cards.
 
 **Then open the example file and edit it.** Each is a finished, checked
 illustration of its layout — all twelve are also in `references/examples.md`,
-one file — or fetch one raw: `https://raw.githubusercontent.com/pravin/spotkit/main/examples/<file>.svg`. Keep every coordinate of the
+one file — or fetch one raw: `https://raw.githubusercontent.com/piku020505/spotkit/main/examples/<file>.svg`. Keep every coordinate of the
 panel, backdrop, float and cards; rename the ids (`-approval` → `-yourname`);
 swap the icon and the contents.
 

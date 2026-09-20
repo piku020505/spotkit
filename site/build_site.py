@@ -9,12 +9,12 @@ sys.path.insert(0, os.path.dirname(__file__))
 import illos
 import build as core
 
-REPO = 'https://github.com/pravin/spotkit'
-RAW = 'https://raw.githubusercontent.com/pravin/spotkit/main'
-SITE = 'https://github.com/pravin/spotkit'
+REPO = 'https://github.com/piku020505/spotkit'
+RAW = 'https://raw.githubusercontent.com/piku020505/spotkit/main'
+SITE = 'https://github.com/piku020505/spotkit'
 AUTHOR = 'pravin'
-AUTHOR_URL = 'https://github.com/pravin'
-GITHUB = 'https://github.com/pravin'
+AUTHOR_URL = 'https://github.com/piku020505'
+GITHUB = 'https://github.com/piku020505'
 
 items = [(title, sub, fn()) for title, sub, fn in illos.PROMPTS]
 LOGO = open(os.path.join(os.path.dirname(__file__), '.logo_inline.html')).read().strip()
@@ -574,7 +574,7 @@ h1 em {{ font-style: normal; color: var(--ink-soft); }}
   }}
 
   // live star count, falling back to whatever was baked in at build time
-  fetch('https://api.github.com/repos/pravin/spotkit')
+  fetch('https://api.github.com/repos/piku020505/spotkit')
     .then(function (r) {{ return r.ok ? r.json() : null; }})
     .then(function (d) {{
       if (d && typeof d.stargazers_count === 'number') {{
