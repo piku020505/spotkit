@@ -265,7 +265,7 @@ of them by hand.
 
 ## Author
 
-Spotkit was built by **[pravin](https://github.com/piku020505)**.
+Spotkit was built by **[Pravin Kumar Mahato](https://github.com/piku020505)**.
 
 [GitHub](https://github.com/piku020505)
 
