@@ -5,6 +5,8 @@
   product illustration — as real SVG, not a picture of one.
 </p>
 
+<p align="center"><a href="https://piku020505.github.io/spotkit/">Website</a></p>
+
 <p align="center">
   <img src="examples/contact-light.svg" alt="Twelve illustrations in light mode: teams, categories, workspace access, documentation, connectors, contributors, notifications, API gateway, roles and access, audit log, app approval, invoices">
 </p>
