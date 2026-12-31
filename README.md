@@ -1,5 +1,7 @@
 <h1 align="center">Spotkit</h1>
 
+[![SPOT, with a round lamp as the O](images/cover-2027.jpg)](https://piku020505.github.io/spotkit/)
+
 <p align="center">
   A Claude Code skill that turns a feature description into a clean, abstract
   product illustration — as real SVG, not a picture of one.
